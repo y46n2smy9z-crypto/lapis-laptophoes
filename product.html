@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="nl" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="lapis-logo.png">
+<title>Lapis Laptophoes — Productpagina</title>
+<meta name="description" content="Bekijk de Lapis laptophoes van alle kanten: voorkant, achterkant, binnenkant en detail. Nog niet te koop.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lapis">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="Lapis Laptophoes — Productpagina">
+<meta property="og:description" content="Bekijk de Lapis laptophoes van alle kanten. Nog niet te koop.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="lapis-sleeve.css">
+<style>
+html,body{margin:0}
+.pp{display:grid;gap:32px;grid-template-columns:1fr}
+@media (min-width:860px){.pp{grid-template-columns:1.1fr 1fr;align-items:start}}
+.pp-main{background:#f4f1ea;border-radius:18px;overflow:hidden}
+.pp-main img{display:block;width:100%;height:auto}
+.pp-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.pp-thumbs button{all:unset;cursor:pointer;display:block;border-radius:12px;overflow:hidden;outline:2px solid transparent;outline-offset:2px;background:#f4f1ea}
+.pp-thumbs button[aria-current="true"]{outline-color:#2f5bff}
+.pp-thumbs button:focus-visible{outline-color:#2f5bff}
+.pp-thumbs img{display:block;width:100%;height:auto}
+.pp-thumbs small{display:block;text-align:center;font-size:.8rem;padding:.4rem 0 .5rem;color:#283152}
+.pp-tag{display:inline-block;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#2f5bff;padding:.35rem .65rem;border-radius:6px;margin:0 0 16px}
+.pp-list{padding-left:1.1rem;margin:1rem 0}
+.pp-list li{margin:.35rem 0}
+.pp-actions{margin-top:1.5rem}
+</style>
+</head>
+<body>
+<div class="sx">
+  <nav class="sx-nav sx-glass" aria-label="Hoofdmenu">
+    <a class="sx-nav__logo" href="index.html"><img src="lapis-logo.png" alt="Lapis" width="572" height="244"></a>
+    <a class="sx-btn" href="index.html">← Terug naar de pagina</a>
+  </nav>
+
+  <section class="sx-section">
+    <div class="sx-wrap">
+      <div class="pp">
+        <div>
+          <div class="pp-main">
+            <img id="pp-img" src="lapis-view-voorkant.jpg" alt="Lapis laptophoes, voorkant met blauw Lapis-logo" width="502" height="502">
+          </div>
+          <div class="pp-thumbs" role="group" aria-label="Foto's van de laptophoes">
+            <button type="button" data-i="0" aria-current="true"><img src="lapis-view-voorkant.jpg" alt="Voorkant" width="502" height="502"><small>Voorkant</small></button>
+            <button type="button" data-i="1" aria-current="false"><img src="lapis-view-achterkant.jpg" alt="Achterkant" width="502" height="502"><small>Achterkant</small></button>
+            <button type="button" data-i="2" aria-current="false"><img src="lapis-view-binnenkant.jpg" alt="Binnenkant" width="502" height="502"><small>Binnenkant</small></button>
+            <button type="button" data-i="3" aria-current="false"><img src="lapis-view-detail.jpg" alt="Detail van de rits en de strepen" width="502" height="502"><small>Detail</small></button>
+          </div>
+        </div>
+
+        <div>
+          <p class="sx-eyebrow">Lapis Laptophoes</p>
+          <h1 class="sx-display sx-mega" style="font-size:clamp(2.4rem,6vw,4rem);margin:.2rem 0 .6rem">Navy-wit gestreept.</h1>
+          <span class="pp-tag">Alleen bekijken · nog niet te koop</span>
+          <p class="sx-lead">Navy-witte strepen rondom, een stevige navy rits-rand en het blauwe Lapis-logo groot op de voorkant.</p>
+          <ul class="pp-list">
+            <li>Navy en wit, doorlopend rondom en over de rits</li>
+            <li>Stevige navy rand met tweeweg-rits over twee zijden</li>
+            <li>Zacht gevoerde binnenkant met schuimdemping</li>
+            <li>Maten 13", 14" en 16", voor MacBook en Windows</li>
+          </ul>
+          <p class="sx-note">Dit zijn ontwerpfoto's. Het echte product kan in kleur of afwerking nog iets afwijken. Bij de lancering delen we de exacte binnenmaten.</p>
+          <div class="pp-actions">
+            <a class="sx-btn sx-btn--primary" href="index.html#notify">Meld je aan voor de lancering <span class="sx-btn__arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="sx-footer"><div class="sx-wrap"><span>© Lapis</span><span>Coming soon</span></div></footer>
+</div>
+<script>
+(function(){
+  var main=document.getElementById("pp-img");
+  var btns=document.querySelectorAll(".pp-thumbs button");
+  btns.forEach(function(b){
+    b.addEventListener("click",function(){
+      var img=b.querySelector("img");
+      main.src=img.getAttribute("src");
+      main.alt=img.getAttribute("alt")+" van de Lapis laptophoes";
+      btns.forEach(function(x){ x.setAttribute("aria-current", x===b ? "true" : "false"); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
